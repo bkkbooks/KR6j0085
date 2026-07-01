@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0085/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 火吽軌別錄
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0914.xml
+    old_id: T18n0914
+hash: sha256:a4a23cb022c33d016354f4afcb41a755d3812f456fb81295b454888b84268f47

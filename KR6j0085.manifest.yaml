@@ -1,0 +1,71 @@
+canonical_identifier: bkk:krp/KR6j0085/v1
+canonical_location: https://kanripo.org/bkk/KR6j0085/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 火吽軌別錄
+  identifiers:
+    alt_id:
+    - T18n0914
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0914.xml
+    old_id: T18n0914
+  edition:
+    short: bkk
+editions:
+- short: 乙
+  label: 乙
+  source_xml_id: wit2
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 原
+  label: 原
+  source_xml_id: wit3
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0085_000.yaml, hash: 'sha256:a4a23cb022c33d016354f4afcb41a755d3812f456fb81295b454888b84268f47'}
+  - {seq: 1, filename: KR6j0085_001.yaml, hash: 'sha256:dc5e7fb661dd11667bc6911b53e5b79db8cbf121aff9493ab605b7675bd2bb16'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0085_001.markers.yaml, hash: 'sha256:046948423a299d3151c92fbb18e8249f99a8e3dabe11fa0ef32f27dd648ee576'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0085_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3221
+  label: 火吽軌別錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0085_T_001-mulu-1
+    span:
+    - body
+    - 1634
+    - 1634
+  label: 護摩法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0085_T_001-mulu-2
+    span:
+    - body
+    - 1892
+    - 1892
+  label: 火𤙖儀軌音義
+  type: mulu
+  level: 1
+hash: sha256:4b07a3654203ebdaff28ee10c44b56e6776f5f5ebaddf5430ec139baa7e4f7b9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
