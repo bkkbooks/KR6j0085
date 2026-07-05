@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0085_000.yaml, hash: 'sha256:a4a23cb022c33d016354f4afcb41a755d3812f456fb81295b454888b84268f47'}
-  - {seq: 1, filename: KR6j0085_001.yaml, hash: 'sha256:dc5e7fb661dd11667bc6911b53e5b79db8cbf121aff9493ab605b7675bd2bb16'}
+  - {seq: 1, filename: KR6j0085_001.yaml, hash: 'sha256:3b0b1807a1ef39c95f3016efbed4c0dc01cd953dc7f7330e80919cf3cbe15f9b'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0085_001.markers.yaml, hash: 'sha256:046948423a299d3151c92fbb18e8249f99a8e3dabe11fa0ef32f27dd648ee576'}
+  - {seq: 0, role: markers, filename: assets/KR6j0085_000.markers.yaml, hash: 'sha256:c7e29361a454c7977148f7b54e5247cb1a6f860cb4cfbcbcd944dff4da6b4540'}
+  - {seq: 1, role: markers, filename: assets/KR6j0085_001.markers.yaml, hash: 'sha256:cf4711a34c05313e0be769f35d77e129408ae20c251cb5f22d2a7b1b36b8d4e5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -65,7 +66,4 @@ table_of_contents:
   label: 火𤙖儀軌音義
   type: mulu
   level: 1
-hash: sha256:4b07a3654203ebdaff28ee10c44b56e6776f5f5ebaddf5430ec139baa7e4f7b9
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:3be714469e8bff920fd18f6df4a903ae00ef887b1788d78f1e45ed19d56528f1
