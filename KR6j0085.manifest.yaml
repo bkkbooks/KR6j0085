@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0085/v1
 canonical_location: https://kanripo.org/bkk/KR6j0085/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 火吽軌別錄
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0085_000.yaml, hash: 'sha256:a4a23cb022c33d016354f4afcb41a755d3812f456fb81295b454888b84268f47'}
-  - {seq: 1, filename: KR6j0085_001.yaml, hash: 'sha256:3b0b1807a1ef39c95f3016efbed4c0dc01cd953dc7f7330e80919cf3cbe15f9b'}
+  - {seq: 1, filename: KR6j0085_001.yaml, hash: 'sha256:b06fb5e4b4713fe512019a24d993da0c0f4267bd7cd5a88b9c25c6d2d3d66a9f'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0085_000.markers.yaml, hash: 'sha256:c7e29361a454c7977148f7b54e5247cb1a6f860cb4cfbcbcd944dff4da6b4540'}
-  - {seq: 1, role: markers, filename: assets/KR6j0085_001.markers.yaml, hash: 'sha256:cf4711a34c05313e0be769f35d77e129408ae20c251cb5f22d2a7b1b36b8d4e5'}
+  - {seq: 1, role: markers, filename: assets/KR6j0085_001.markers.yaml, hash: 'sha256:6b230a801d48fbd4380bd636593698f420d6a5d64ead24373eaaa44178235f7a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -66,4 +66,7 @@ table_of_contents:
   label: 火𤙖儀軌音義
   type: mulu
   level: 1
-hash: sha256:3be714469e8bff920fd18f6df4a903ae00ef887b1788d78f1e45ed19d56528f1
+hash: sha256:56fd0fbf1b52ddade54522306e1aa5aec7d9d911f8611c3f896f5b87aaa1de5d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
